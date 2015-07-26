@@ -1,6 +1,6 @@
-# Pyjokes
+# pyjokes
 
-Pyjokes is a Python module for one-line programmer jokes. `pip install pyjokes` and run `pyjoke`. Pyjokes was founded at [PySS14](http://pyss.org/).
+pyjokes is a Python module for one-line programmer jokes. `pip install pyjokes` and run `pyjoke`. Pyjokes was founded at [PySS14](http://pyss.org/).
 
 ## Pyjokes Society
 
