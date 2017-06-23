@@ -19,6 +19,7 @@ Members:
 - [Francisco Fernandez](https://github.com/fcofdez)
 - [Harry Percival](https://github.com/hjwp/)
 - [Sarah Bird](https://github.com/birdsarah)
+- [Sam Alder](https://github.com/samalderhyde)
 
 Honourary Members:
 
